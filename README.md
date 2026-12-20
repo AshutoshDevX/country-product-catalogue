@@ -47,6 +47,7 @@ A full-stack product catalogue management application built using React, Django 
 ## Project Structure
 
 ```text
+
 country-product-catalogue/
 ├── backend/
 │   ├── accounts/
@@ -56,6 +57,7 @@ country-product-catalogue/
 │   ├── config/
 │   ├── manage.py
 │   └── requirements.txt
+│
 ├── frontend/
 │   ├── src/
 │   │   ├── api/
@@ -64,6 +66,18 @@ country-product-catalogue/
 │   │   ├── layouts/
 │   │   └── pages/
 │   └── package.json
+│
+├── docs/
+│   └── database-schema.md
+│
+├── screenshots/
+│   ├── 01-public-catalogue.png
+│   ├── 02-login.png
+│   ├── 03-super-admin-dashboard.png
+│   ├── 04-product-management.png
+│   ├── 05-approval-management.png
+│   └── 06-country-admin-dashboard.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -78,7 +92,7 @@ country-product-catalogue/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AshutoshDevX/country-product-catalogue
 cd country-product-catalogue
 ```
 
@@ -198,9 +212,25 @@ The database schema and Entity Relationship Diagram are available here:
 
 All protected endpoints require a valid JWT access token and the appropriate role.
 
-## Screenshots
+## Application Screenshots
 
-Application screenshots will be available in the `screenshots/` directory.
+### 1. Public Catalogue
+![Public Catalogue](screenshots/01-public-catalogue.png)
+
+### 2. Login Page
+![Login Page](screenshots/02-login.png)
+
+### 3. Super Admin Dashboard
+![Super Admin Dashboard](screenshots/03-super-admin-dashboard.png)
+
+### 4. Product Management
+![Product Management](screenshots/04-product-management.png)
+
+### 5. Approval Management
+![Approval Management](screenshots/05-approval-management.png)
+
+### 6. Country Admin Dashboard
+![Country Admin Dashboard](screenshots/06-country-admin-dashboard.png)
 
 - Public Catalogue
 - Login Page
