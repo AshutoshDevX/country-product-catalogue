@@ -189,6 +189,13 @@ http://localhost:5173
 | GET | `/api/approvals/requests/mine/` | List own requests |
 | POST | `/api/approvals/requests/{id}/review/` | Approve or reject request |
 
+
+## Database Schema
+
+The database schema and Entity Relationship Diagram are available here:
+
+[View Database Schema](docs/database-schema.md)
+
 All protected endpoints require a valid JWT access token and the appropriate role.
 
 ## Screenshots
