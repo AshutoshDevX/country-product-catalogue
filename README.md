@@ -226,11 +226,8 @@ All protected endpoints require a valid JWT access token and the appropriate rol
 ### 4. Product Management
 ![Product Management](screenshots/04-product-management.png)
 
-### 5. Approval Management
-![Approval Management](screenshots/05-approval-management.png)
-
-### 6. Country Admin Dashboard
-![Country Admin Dashboard](screenshots/06-country-admin-dashboard.png)
+### 5. Country Admin Dashboard
+![Country Admin Dashboard](screenshots/05-country-admin-dashboard.png)
 
 - Public Catalogue
 - Login Page
