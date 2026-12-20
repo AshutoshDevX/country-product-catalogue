@@ -108,3 +108,22 @@ class ApprovalRequestReviewView(APIView):
             ApprovalRequestSerializer(approval_request).data,
             status=status.HTTP_200_OK
         )
+
+
+
+class MyApprovalRequestsView(generics.ListAPIView):
+    serializer_class = ApprovalRequestSerializer
+    permission_classes = [IsAuthenticated, IsCountryAdmin]
+
+    def get_queryset(self):
+        return ApprovalRequest.objects.filter(
+            created_by=self.request.user,
+            country_product__country=self.request.user.country
+        ).select_related(
+            "country_product__product",
+            "country_product__country",
+            "created_by",
+            "reviewed_by",
+        ).prefetch_related(
+            "requested_pack_sizes"
+        ).order_by("-created_at")

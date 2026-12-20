@@ -5,6 +5,7 @@ from .views import (
     ApprovalRequestCreateView,
     ApprovalRequestListView,
     ApprovalRequestReviewView,
+    MyApprovalRequestsView
 )
 
 urlpatterns = [
@@ -22,5 +23,10 @@ urlpatterns = [
         "requests/<int:pk>/review/",
         ApprovalRequestReviewView.as_view(),
         name="review_approval_request"
+    ),
+    path(
+        "requests/mine/",
+        MyApprovalRequestsView.as_view(),
+        name="my_approval_requests",
     ),
 ]
